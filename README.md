@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I’m Prohan 👋
 
-<!--
-**proman143/proman143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer | AI & Automation Enthusiast**
 
-Here are some ideas to get you started:
+I build websites, explore AI, and automate repetitive work. I also share free resources to help others learn.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Do
+
+- 🌐 **Web Development**: building clean, responsive websites
+- 🤖 **AI Automation**: creating workflows that save time
+- 🧠 **Artificial Intelligence**: experimenting with AI tools and ideas
+- 🎁 **Free Resources**: collecting and sharing useful learning material
+
+## 🛠️ Tools & Technologies
+
+`HTML` `CSS` `JavaScript`
+
+## 📫 Connect With Me
+
+- GitHub: [@proman143](https://github.com/proman143)
+
+⭐ Follow me for free resources and new projects!
